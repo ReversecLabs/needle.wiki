@@ -1,6 +1,6 @@
 # Manual
 
-## **1. Setup the Device**
+## **1. Device Setup**
 
 The only prerequisite is a Jailbroken device, with the following packages installed:
 
@@ -10,7 +10,7 @@ The only prerequisite is a Jailbroken device, with the following packages instal
 
 
 
-## **2. Setup Workstation**
+## **2. Workstation Setup**
 
 ### Get a copy of Needle
 
