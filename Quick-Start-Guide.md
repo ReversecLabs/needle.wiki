@@ -1,4 +1,6 @@
-## Standard usage
+## Startup
+
+#### Standard usage
 
 To launch Needle, just open a console and type:
 
@@ -9,7 +11,7 @@ python needle.py
 You will be presented with Needle's command line interface.
 
 
-## Automated, using a resource file
+#### Automated, using a resource file
 
 First, create a resource file with the commands you want to have automatically executed. For example:
 
@@ -34,3 +36,7 @@ Then, launch Needle and instruct it to load the resource file:
 ```
 python needle.py -r config.txt
 ```
+
+## Usage Walkthrough 
+
+A complete walkthrough on how to quickly get up to speed with Needle can be found on the MWR Labs website: [https://labs.mwrinfosecurity.com/blog/needle-how-to/](https://labs.mwrinfosecurity.com/blog/needle-how-to/)
