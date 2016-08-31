@@ -12,7 +12,8 @@ Created by **MWR InfoSecurity** ([@MWRLabs](https://www.twitter.com/@MWRLabs))
 
 ## Developers
 
-Coming soon...
+* [APIs](https://github.com/mwrlabs/needle/wiki/APIs)
+* Contribution Guide: _coming soon..._
 
 
 
