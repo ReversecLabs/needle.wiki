@@ -25,7 +25,7 @@ git clone https://github.com/mwrlabs/needle.git
 
 ```
 # Unix packages
-sudo apt-get install python2.7 python2.7-dev sshpass sqlite3 libimobiledevice4 libimobiledevice-utils lib32ncurses5-dev
+sudo apt-get install python2.7 python2.7-dev sshpass sqlite3 lib32ncurses5-dev
 
 # Python packages
 sudo pip install readline
