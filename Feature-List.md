@@ -14,10 +14,11 @@ Area           	| What       		| Command                                   | Des
 **[BINARY]** | Class Dump | `use binary/class_dump` |  Dump the class interfaces |
 **[BINARY]**	| Compilation Checks	| `use binary/compilation_checks`           | Check for protections (PIE, ARC, stack canaries, binary encryption) |
 **[BINARY]**    | Install IPA                   | `use binary/install`                      | Automatically upload and install an IPA on the device |
-**[BINARY]**	| App Metadata 				| `use binary/metadata`                     | Display the app's metadata (UUID, app name/version, bundle name/id, bundle/data/binary directory, binary path/name, entitlements, url handlers, architectures, platform/sdk/os version) |
+**[BINARY]**	| App Metadata 				| `use binary/metadata`                     | Display the app's metadata (UUID, app name/version, bundle name/id, bundle/data/binary directory, binary path/name, entitlements, url handlers, architectures, platform/sdk/os version), ATS settings, app extensions |
 **[BINARY]** | Pull IPA | `use binary/pull_ipa` | Decrypt and pull the application's IPA from the device |
 **[BINARY]**    | Shared Libraries          | `use binary/shared_libraries`             | List the shared libraries used by the application | 
 **[BINARY]**    | Strings                   | `use binary/strings`                      | Find strings in the (decrypted) application binary, then try to extract URIs and ViewControllers |
+**[BINARY]**    | Universal Links			| `use binary/universal_links`				| Display an applications universal links. Can also determine if apple-app-site-association is signed or not |
 **[COMMS]** | Delete Installed Certificates | `use comms/certs/delete_ca` | Delete one (or more) certificates installed on device |
 **[COMMS]** | Export Installed Certificates | `use comms/certs/export_ca` | Export one (or more) certificates installed on device |
 **[COMMS]** | Import Installed Certificates | `use comms/certs/import_ca` | Import a certificate from a file in PEM format |
@@ -32,6 +33,7 @@ Area           	| What       		| Command                                   | Des
 **[DYNAMIC]**   | Syslog Monitor            | `use dynamic/monitor/syslog`   | Monitor the syslog in background and dump its content |
 **[DYNAMIC]**   | Syslog Watch              | `use dynamic/watch/syslog`         | Watch the syslog in realtime |
 **[HOOKING]**   | Cycript shell             | `use hooking/cycript/cycript_shell`       | Spawn a Cycript shell attached to the target app |
+**[HOOKING]**   | Cycript TouchID           | `use hooking/cycript/cycript_touchid`     | Circumvent Touch ID when implemented using LocalAuthentication framework |
 **[HOOKING]**   | Frida launcher               | `use hooking/frida/frida_launcher`           | Run Frida scripts (JS payloads) |
 **[HOOKING]**   | Frida shell               | `use hooking/frida/frida_shell`           | Spawn a Frida shell attached to the target app |
 **[HOOKING]**   | Frida trace               | `use hooking/frida/frida_trace`           | Trace the specified functions using frida-trace |
@@ -46,5 +48,6 @@ Area           	| What       		| Command                                   | Des
 **[STORAGE]**   | Plist Files               | `use storage/data/files_plist`            | List plist files contained in the app folders, alongside with their Data Protection Class. Plus, offers the chance to inspect them with _Plutil_ |
 **[STORAGE]**   | SQL Files                 | `use storage/data/files_sql`              | List SQL files contained in the app folders, alongside with their Data Protection Class. Plus, offers the chance to pull and inspect them with _SQLite3_ |
 **[STORAGE]**   | Dump Keychain             | `use storage/data/keychain_dump`          | Dump the keychain |
-**[VARIOUS]** | List Installed Applications | `use various/list_apps` | Provide a list of the bundle IDs of all the apps installed on the device |
 **[VARIOUS]** | Clean Storage | `use various/clean_storage` |  Clean device storage from leftovers artefacts of other tools (e.g., Frida) |
+**[VARIOUS]** | Hosts File | `use various/hosts` | Show the content of the device's /etc/hosts file, and offer the chance to edit it |
+**[VARIOUS]** | List Installed Applications | `use various/list_apps` | Provide a list of the bundle IDs of all the apps installed on the device |
