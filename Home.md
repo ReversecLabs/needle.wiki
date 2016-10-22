@@ -6,13 +6,15 @@ Created by **MWR InfoSecurity** ([@MWRLabs](https://www.twitter.com/@MWRLabs))
 
 ## Users
 
-* [Installation Guide](https://github.com/mwrlabs/needle/wiki/Installation-Guide)
-* [Quick Start Guide](https://github.com/mwrlabs/needle/wiki/Quick-Start-Guide)
-* [Feature List](https://github.com/mwrlabs/needle/wiki/Feature-List)
+1. [Installation Guide](https://github.com/mwrlabs/needle/wiki/Installation-Guide)
+2. [Quick Start Guide](https://github.com/mwrlabs/needle/wiki/Quick-Start-Guide)
+3. [Basic Features](https://github.com/mwrlabs/needle/wiki/Basic-Features)
+4. [Command References](https://github.com/mwrlabs/needle/wiki/Command-Reference)
+5. [Modules Usage](https://github.com/mwrlabs/needle/wiki/Modules-Usage)
+6. [Background Jobs](https://github.com/mwrlabs/needle/wiki/Background-Jobs)
+7. [Feature List](https://github.com/mwrlabs/needle/wiki/Feature-List)
 
 ## Developers
 
-* [APIs](https://github.com/mwrlabs/needle/wiki/APIs)
-* [Contribution Guide](https://github.com/mwrlabs/needle/blob/master/.github/CONTRIBUTING.md)
-
-
+1. [Contribution Guide](https://github.com/mwrlabs/needle/blob/master/.github/CONTRIBUTING.md)
+2. [APIs](https://github.com/mwrlabs/needle/wiki/APIs)
