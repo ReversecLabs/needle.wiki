@@ -1,4 +1,4 @@
-### Users
+## Users
 
 1. [Installation Guide](https://github.com/mwrlabs/needle/wiki/Installation-Guide)
 2. [Quick Start Guide](https://github.com/mwrlabs/needle/wiki/Quick-Start-Guide)
@@ -8,7 +8,8 @@
 6. [Background Jobs](https://github.com/mwrlabs/needle/wiki/Background-Jobs)
 7. [Feature List](https://github.com/mwrlabs/needle/wiki/Feature-List)
 
-### Developers
+## Developers
 
-1. [Contribution Guide](https://github.com/mwrlabs/needle/blob/master/.github/CONTRIBUTING.md)
-2. [APIs](https://github.com/mwrlabs/needle/wiki/APIs)
+1. [Architecture](https://github.com/mwrlabs/needle/wiki/Architecture)
+2. [How to Contribute](https://github.com/mwrlabs/needle/wiki/How-To-Contribute)
+3. [Contribution Guide](https://github.com/mwrlabs/needle/blob/master/.github/CONTRIBUTING.md)
