@@ -37,7 +37,7 @@ Area           	| What       		| Command                                   | Des
 **[HOOKING]**   | Frida launcher               | `use hooking/frida/frida_launcher`           | Run Frida scripts (JS payloads) |
 **[HOOKING]**   | Frida shell               | `use hooking/frida/frida_shell`           | Spawn a Frida shell attached to the target app |
 **[HOOKING]**   | Frida trace               | `use hooking/frida/frida_trace`           | Trace the specified functions using frida-trace |
-**[HOOKING]**   | Dump UI             | `use hooking/frida/script_dump-ui`    | `Print the view hierarchy` |
+**[HOOKING]**   | Dump UI             | `use hooking/frida/script_dump-ui`    | Print the view hierarchy |
 **[HOOKING]** | Enumerate All Methods | `use hooking/frida/script_enum-all-methods` | Enumerate all methods from all classes in the application |
 **[HOOKING]** | Enumerate Classes | `use hooking/frida/script_enum-classes` | Enumerate available classes |
 **[HOOKING]** | Enumerate Methods | `use hooking/frida/script_find-class-enum-methods` | Find the target class specified and enumerate its methods |
