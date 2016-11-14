@@ -24,7 +24,6 @@ needle
 |   |   `-- options.py                      [wrapper for the global/local options]
 |   `-- utils
 |       |-- constants.py                    [global constants for the framework]
-|       |-- __init__.py
 |       |-- menu.py                         [show menus to the user]
 |       |-- printer.py                      [provides logging]
 |       `-- utils.py                        [various utils (path manipulation, escaping, etc)]
