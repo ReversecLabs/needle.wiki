@@ -28,11 +28,7 @@ git clone https://github.com/mwrlabs/needle.git
 sudo apt-get install python2.7 python2.7-dev sshpass sqlite3 lib32ncurses5-dev
 
 # Python packages
-sudo pip install readline
-sudo pip install paramiko
-sudo pip install sshtunnel
-sudo pip install frida
-sudo pip install mitmproxy
+sudo pip install readline paramiko sshtunnel frida mitmproxy
 ```
 
 
