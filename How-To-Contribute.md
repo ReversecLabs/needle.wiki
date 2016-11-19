@@ -20,5 +20,4 @@ For complete instructions on how to submit a good enhancement suggestion, please
 Unsure where to begin contributing? You can start by looking through:
 
 * :mag_right: [open issues](https://github.com/mwrlabs/needle/issues)
-* :clipboard: [new features that needs to be implemented](https://github.com/mwrlabs/needle/projects/1)
 
