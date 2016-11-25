@@ -6,7 +6,8 @@
 4. [Command References](https://github.com/mwrlabs/needle/wiki/Command-Reference)
 5. [Modules Usage](https://github.com/mwrlabs/needle/wiki/Modules-Usage)
 6. [Background Jobs](https://github.com/mwrlabs/needle/wiki/Background-Jobs)
-7. [Feature List](https://github.com/mwrlabs/needle/wiki/Feature-List)
+7. [Theos Integration](https://github.com/mwrlabs/needle/wiki/Theos-Integration)
+8. [Feature List](https://github.com/mwrlabs/needle/wiki/Feature-List)
 
 ## Developers
 
