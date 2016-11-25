@@ -43,6 +43,7 @@ Area           	| What       		| Command                                   | Des
 **[HOOKING]** | Enumerate All Methods | `use hooking/frida/script_enum-all-methods` | Enumerate all methods from all classes in the application |
 **[HOOKING]** | Enumerate Classes | `use hooking/frida/script_enum-classes` | Enumerate available classes |
 **[HOOKING]** | Enumerate Methods | `use hooking/frida/script_find-class-enum-methods` | Find the target class specified and enumerate its methods |
+**[HOOKING]** | Theos Tweak       | `use hooking/theos/theos_tweak`   | Automate management of THEOS Tweaks |
 **[STATIC]**	| Code Checks				| `use static/code_checks`                  | Static analysis of the apps's source code. Aims to find usage of potentially insecure functions. Can be applied to a whole folder or, if SECONDARY_FOLDER is specified, only to the diffs computed among the 2 versions of the same codebase.  |
 **[STORAGE]**   | Keyboard Autocomplete Caching | `use storage/caching/keyboard_autocomplete` | Dump the content of the keyboard's autocomplete databases in order to help identify if sensitive information input into the application could be cached |
 **[STORAGE]**   | Screenshot Caching        | `use storage/caching/screenshot`          | Test if a screenshot of the application's main window is cached when the application's process is moved to the background |
