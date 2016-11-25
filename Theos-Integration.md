@@ -18,15 +18,21 @@ First of all, this module needs a bit of configuration:
 
 The module has some options:
 
-* **PACKAGE_NAME**: this is the name of the `.deb` file that is going to be created. Once installed, you can check for its presence by typing the following in a shell: `iphone:# dpkg -l`
+* **PACKAGE_NAME**: this is the name of the `.deb` file that is going to be created. Once installed, you can check for its presence by typing the following in a shell: 
+`iphone:# dpkg -l`
 * **PROGRAM**: the editor you want to use to modify the Tweak
 * **PROJECT_NAME**: the name of your project
 * **SUBSTRATE_FILTER**: the Bundle ID of your target application
 * **TERMINATE_APP**: a space-separated list of apps to terminate upon installation of your Tweak
 
-In particular
-            'run: create, edit, and install Tweak',
-            'view: view the Tweak',
-            'edit: edit the Tweak',
-            'install: (re)install the Tweak',
-            'disinstall: disinstall the Tweak'
+
+### Execution types
+
+Once configured, you can do multiple things with this module. 
+In particular:
+
+* `[needle][theos_tweak] > run`: this will create the Tweak, let you modify its content, and then install the Tweak on your device
+* `[needle][theos_tweak] > view`: view the content of your Tweak
+* `[needle][theos_tweak] > edit`: edit and reinstall the Tweak
+* `[needle][theos_tweak] > install`: (re)install the Tweak
+* `[needle][theos_tweak] > disinstall`: disinstall the Tweak
