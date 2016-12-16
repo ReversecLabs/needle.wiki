@@ -11,6 +11,7 @@ Area           	| What       		| Command                                   | Des
 **[CORE]**	| Drop shell		| `shell`                         	        | Drop a shell on the remote device |
 **[CORE]**	| Do command		| `exec_command <cmd>`                      | Execute a single command on the remote device |
 **[CORE]**	| Push/pull		| `<push\pull> <src> <dst>`                 | Push/pull files on the device |
+**[BINARY]**    | Checksums             | `use binary/checksums`     | Compute different checksums of the application binary: MD5, SHA1, SHA224, SHA256, SHA384, SHA512
 **[BINARY]** | Class Dump | `use binary/class_dump` |  Dump the class interfaces |
 **[BINARY]**	| Compilation Checks	| `use binary/compilation_checks`           | Check for protections (PIE, ARC, stack canaries, binary encryption) |
 **[BINARY]**    | Install IPA                   | `use binary/install`                      | Automatically upload and install an IPA on the device |
