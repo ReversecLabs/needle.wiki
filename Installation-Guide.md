@@ -28,7 +28,7 @@ git clone https://github.com/mwrlabs/needle.git
 sudo apt-get install python2.7 python2.7-dev sshpass sqlite3 lib32ncurses5-dev
 
 # Python packages
-sudo pip install readline paramiko sshtunnel frida mitmproxy
+sudo pip install readline paramiko sshtunnel frida mitmproxy biplist
 ```
 
 
@@ -45,6 +45,7 @@ sudo -H pip install --upgrade --user readline
 sudo -H pip install --upgrade --user paramiko
 sudo -H pip install --upgrade --user sshtunnel
 sudo -H pip install --upgrade --user frida
+sudo -H pip install --upgrade --user biplist
 
 # sshpass
 brew install https://raw.githubusercontent.com/kadwanev/bigboybrew/master/Library/Formula/sshpass.rb
