@@ -42,7 +42,7 @@ Area           	| What       		| Command                                   | Des
 **[HOOKING]**   | Frida trace               | `use hooking/frida/frida_trace`           | Trace the specified functions using frida-trace |
 **[HOOKING]**   | Anti Hooking Check   | `use hooking/frida/script_anti-hooking-check` | Display an Alert in the target application. Can be used as simple proof that there are no anti-hooking checks in place |
 **[HOOKING]**   | iCloud Backups       | `use hooking/frida/script_documents-backup-attr`  | List files within the "Documents" directory not excluded from iCloud Backups |
-**[HOOKING]**   | Frida Script: Keychain Dumper | `use hooking/frida/script_dump-keychain` | Retrieve all the keychain items belonging to the target application |  
+**[HOOKING]**   | Keychain Dumper | `use hooking/frida/script_dump-keychain` | Retrieve all the keychain items belonging to the target application |  
 **[HOOKING]**   | Dump UI             | `use hooking/frida/script_dump-ui`    | Print the view hierarchy |
 **[HOOKING]** | Enumerate All Methods | `use hooking/frida/script_enum-all-methods` | Enumerate all methods from all classes in the application |
 **[HOOKING]** | Enumerate Classes | `use hooking/frida/script_enum-classes` | Enumerate available classes |
