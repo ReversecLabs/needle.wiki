@@ -54,10 +54,6 @@ brew install https://raw.githubusercontent.com/kadwanev/bigboybrew/master/Librar
 wget https://github.com/mitmproxy/mitmproxy/releases/download/v0.17.1/mitmproxy-0.17.1-osx.tar.gz
 tar -xvzf mitmproxy-0.17.1-osx.tar.gz
 sudo cp mitmproxy-0.17.1-osx/mitm* /usr/local/bin/
-
-# libimobiledevice4
-brew install -v --fresh automake autoconf libtool wget libimobiledevice
-brew install -v --HEAD --fresh --build-from-source ideviceinstaller
 ```
 
 
