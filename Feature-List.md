@@ -18,7 +18,7 @@ Area           	| What       		| Command                                   | Des
 **[BINARY]**	| App Metadata 				| `use binary/metadata`                     | Display the app's metadata (UUID, app name/version, bundle name/id, bundle/data/binary directory, binary path/name, entitlements, url handlers, architectures, platform/sdk/os version), ATS settings, app extensions |
 **[BINARY]** | Pull IPA | `use binary/pull_ipa` | Decrypt and pull the application's IPA from the device |
 **[BINARY]**    | Shared Libraries          | `use binary/shared_libraries`             | List the shared libraries used by the application | 
-**[BINARY]**    | Strings                   | `use binary/strings`                      | Find strings in the (decrypted) application binary, then try to extract URIs and ViewControllers |
+**[BINARY]**    | Strings                   | `use binary/strings`                      | Find strings in the (decrypted) application binary and resources, then try to extract URIs and ViewControllers |
 **[BINARY]**    | Universal Links			| `use binary/universal_links`				| Display an applications universal links. Can also determine if apple-app-site-association is signed or not |
 **[COMMS]** | Delete Installed Certificates | `use comms/certs/delete_ca` | Delete one (or more) certificates installed on device |
 **[COMMS]** | Export Installed Certificates | `use comms/certs/export_ca` | Export one (or more) certificates installed on device |
