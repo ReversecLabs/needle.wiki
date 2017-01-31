@@ -16,6 +16,7 @@ Area           	| What       		| Command                                   | Des
 **[BINARY]**	| Compilation Checks	| `use binary/compilation_checks`           | Check for protections (PIE, ARC, stack canaries, binary encryption) |
 **[BINARY]**    | Install IPA                   | `use binary/install`                      | Automatically upload and install an IPA on the device |
 **[BINARY]**	| App Metadata 				| `use binary/metadata`                     | Display the app's metadata (UUID, app name/version, bundle name/id, bundle/data/binary directory, binary path/name, entitlements, url handlers, architectures, platform/sdk/os version), ATS settings, app extensions |
+**[BINARY]**    | Provisioning Profile  | `use binary/provisioning_profile`   | Inspect the provisioning profile of the application |
 **[BINARY]** | Pull IPA | `use binary/pull_ipa` | Decrypt and pull the application's IPA from the device |
 **[BINARY]**    | Shared Libraries          | `use binary/shared_libraries`             | List the shared libraries used by the application | 
 **[BINARY]**    | Strings                   | `use binary/strings`                      | Find strings in the (decrypted) application binary and resources, then try to extract URIs and ViewControllers |
