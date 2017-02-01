@@ -43,7 +43,7 @@ The tool has some global options (listed with the "`show options`" command, and 
 * **USERNAME, PASSWORD**: SSH credentials of the testing device (set by default to "root" and "alpine", respectively)
 * **PUB_KEY_AUTH**: Use public key authentication to authenticate to the device. Key must be present in the ssh-agent if a passphrase is used
 * **IP, PORT**: the session manager embedded in the core of Needle is able to handle SSH connections over Wi-Fi or USB. If SSH-over-USB is the chosen method, the IP option must be set to localhost ("set IP 127.0.0.1"), and PORT set to anything different from 22 ("set PORT 2222")
-* **APP**: this is the bundle identifier of the app to analyze (e.g., "com.example.app"). If it is not known beforehand, this field can be left empty. In this case, Needle will launch a wizard which prompts the user to select an app among those already installed on the device
+* **APP**: this is the bundle identifier of the app to analyse (e.g., "com.example.app"). If it is not known beforehand, this field can be left empty. In this case, Needle will launch a wizard which prompts the user to select an app among those already installed on the device
 * **OUTPUT_FOLDER**: this is the full path of the output folder, where Needle will store the output of the modules
 * **SETUP_DEVICE**: if set to True, Needle checks if all the dependencies needed are already present on the device, otherwise it will install them
 * **SAVE_HISTORY**: if set to True, the command history will be persisted across sessions
