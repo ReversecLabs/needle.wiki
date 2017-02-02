@@ -3,24 +3,27 @@ Area           	| What       		| Command                                   | Des
 **[CORE]**	| CLI interface		| `python needle.py`                        |                |
 **[CORE]**      | Use resource file           | `python -r <path to file>`                | Executes commands from a resource file |
 **[CORE]**	| Session manager 	|                                           | SSH, USB over SSH |
-**[CORE]**      | Device auto-configuration |  `set SETUP_DEVICE True`       | On launch, Needle checks if all the tools needed are already on the device, otherwise it will install them |
+**[CORE]**      | Device auto-configuration |  `set SETUP_DEVICE True`      | On launch, Needle checks if all the tools needed are already on the device, otherwise it will install them |
 **[CORE]**	| Modular approach 	| `show modules`, `use <module_name>`, `show [options\source\info\globals]` | Show details of a particular module, once selected |
-**[CORE]**      | Background jobs       | `jobs`, `kill <num>`                      | List running jobs and kill them |
+**[CORE]**      | Background jobs       | `jobs`, `kill <num>`              | List running jobs and kill them |
 **[CORE]**	| Search         	| `search <query>`                          | Search available modules |
-**[CORE]**      | Local command         | `<cmd>`                                   | Execute a command on the local workstation |
+**[CORE]**      | Local command         | `<cmd>`                           | Execute a command on the local workstation |
 **[CORE]**	| Drop shell		| `shell`                         	        | Drop a shell on the remote device |
 **[CORE]**	| Do command		| `exec_command <cmd>`                      | Execute a single command on the remote device |
-**[CORE]**	| Push/pull		| `<push\pull> <src> <dst>`                 | Push/pull files on the device |
-**[BINARY]**    | Checksums             | `use binary/checksums`     | Compute different checksums of the application binary: MD5, SHA1, SHA224, SHA256, SHA384, SHA512
-**[BINARY]** | Class Dump | `use binary/class_dump` |  Dump the class interfaces |
-**[BINARY]**	| Compilation Checks	| `use binary/compilation_checks`           | Check for protections (PIE, ARC, stack canaries, binary encryption) |
-**[BINARY]**    | Install IPA                   | `use binary/install`                      | Automatically upload and install an IPA on the device |
-**[BINARY]**	| App Metadata 				| `use binary/metadata`                     | Display the app's metadata (UUID, app name/version, bundle name/id, bundle/data/binary directory, binary path/name, entitlements, url handlers, architectures, platform/sdk/os version), ATS settings, app extensions |
-**[BINARY]**    | Provisioning Profile  | `use binary/provisioning_profile`   | Inspect the provisioning profile of the application |
-**[BINARY]** | Pull IPA | `use binary/pull_ipa` | Decrypt and pull the application's IPA from the device |
-**[BINARY]**    | Shared Libraries          | `use binary/shared_libraries`             | List the shared libraries used by the application | 
-**[BINARY]**    | Strings                   | `use binary/strings`                      | Find strings in the (decrypted) application binary and resources, then try to extract URIs and ViewControllers |
-**[BINARY]**    | Universal Links			| `use binary/universal_links`				| Display an applications universal links. Can also determine if apple-app-site-association is signed or not |
+**[CORE]**	| Push/pull		| `<push\pull> <src> <dst>`                     | Push/pull files on the device |
+**[BINARY]**    | Checksums             | `use binary/info/checksums`       | Compute different checksums of the application binary: MD5, SHA1, SHA224, SHA256, SHA384, SHA512
+**[BINARY]**	| Compilation Checks	| `use binary/info/compilation_checks`           | Check for protections (PIE, ARC, stack canaries, binary encryption) |
+**[BINARY]**	| App Metadata 				| `use binary/info/metadata`                 | Display the app's metadata (UUID, app name/version, bundle name/id, bundle/data/binary directory, binary path/name, entitlements, url handlers, architectures, platform/sdk/os version), ATS settings, app extensions |
+**[BINARY]**    | Provisioning Profile | `use binary/info/provisioning_profile`         | Inspect the provisioning profile of the application |
+**[BINARY]**    | Universal Links	   | `use binary/info/universal_links` 	| Display an applications universal links. Can also determine if apple-app-site-association is signed or not |
+**[BINARY]**    | Install IPA          | `use binary/installation/install`     | Automatically upload and install an IPA on the device |
+**[BINARY]**    | Pull IPA 			   | `use binary/info/pull_ipa` 		   | Decrypt and pull the application's IPA from the device |
+**[BINARY]** | Class Dump | `use binary/reversing/class_dump` |  Dump the class interfaces |
+**[BINARY]** | Enumerate All Methods (Frida) | `use binary/reversing/class_dump_frida_enum-all-methods` | Enumerate all methods from all classes in the application |
+**[BINARY]** | Enumerate Classes (Frida) | `use binary/reversing/class_dump_frida_enum-classes` | Enumerate available classes |
+**[BINARY]** | Enumerate Methods (Frida) | `use binary/reversing/class_dump_frida_find-class-enum-methods` | Find the target class specified and enumerate its methods |
+**[BINARY]**    | Shared Libraries          | `use binary/reversing/shared_libraries`             | List the shared libraries used by the application | 
+**[BINARY]**    | Strings                   | `use binary/reversing/strings`                      | Find strings in the (decrypted) application binary and resources, then try to extract URIs and ViewControllers |
 **[COMMS]** | Delete Installed Certificates | `use comms/certs/delete_ca` | Delete one (or more) certificates installed on device |
 **[COMMS]** | Export Installed Certificates | `use comms/certs/export_ca` | Export one (or more) certificates installed on device |
 **[COMMS]** | Import Installed Certificates | `use comms/certs/import_ca` | Import a certificate from a file in PEM format |
@@ -28,6 +31,7 @@ Area           	| What       		| Command                                   | Des
 **[COMMS]** | Install MitmProxy CA Certificate | `use comms/certs/install_ca_mitm` | Install the CA Certificate of MitmProxy on the device |
 **[COMMS]** | List Installed Certificates | `use comms/certs/list_ca` | List the certificates installed on device |
 **[COMMS]** | View Server Certificate | `use comms/certs/view_cert` | View details of TLS certificate presented by a specified site |
+**[COMMS]** | TLS Pinning Bypass (Frida) | `comms/proxy/pinning_bypass_frida` | Disable TLS Certificate Pinning for the target application |
 **[COMMS]** | Intercepting Proxy | `use comms/proxy/proxy_regular` | Intercept the traffic generated by the device |
 **[DYNAMIC]** | Jailbreak Detection | `use dynamic/detection/jailbreak_detection` | Verify that the app cannot be run on a jailbroken device |
 **[DYNAMIC]**   | URI Handler               | `use dynamic/ipc/open_uri`                | Test IPC attacks by launching URI Handlers |
@@ -42,16 +46,11 @@ Area           	| What       		| Command                                   | Des
 **[HOOKING]**   | Frida shell               | `use hooking/frida/frida_shell`           | Spawn a Frida shell attached to the target app |
 **[HOOKING]**   | Frida trace               | `use hooking/frida/frida_trace`           | Trace the specified functions using frida-trace |
 **[HOOKING]**   | Anti Hooking Check   | `use hooking/frida/script_anti-hooking-check` | Display an Alert in the target application. Can be used as simple proof that there are no anti-hooking checks in place |
-**[HOOKING]**   | iCloud Backups       | `use hooking/frida/script_documents-backup-attr`  | List files within the "Documents" directory not excluded from iCloud Backups |
-**[HOOKING]**   | Keychain Dumper | `use hooking/frida/script_dump-keychain` | Retrieve all the keychain items belonging to the target application |  
 **[HOOKING]**   | Dump UI             | `use hooking/frida/script_dump-ui`    | Print the view hierarchy |
-**[HOOKING]** | Enumerate All Methods | `use hooking/frida/script_enum-all-methods` | Enumerate all methods from all classes in the application |
-**[HOOKING]** | Enumerate Classes | `use hooking/frida/script_enum-classes` | Enumerate available classes |
-**[HOOKING]** | Enumerate Methods | `use hooking/frida/script_find-class-enum-methods` | Find the target class specified and enumerate its methods |
-**[HOOKING]** | TLS Pinning Bypass | `hooking/frida/script_pinning_bypass` | Disable TLS Certificate Pinning for the target application |
 **[HOOKING]** | List Tweaks       | `use hooking/theos/list_tweaks`   | List all the Tweaks installed using Needle |
 **[HOOKING]** | Theos Tweak       | `use hooking/theos/theos_tweak`   | Automate management of THEOS Tweaks |
 **[STATIC]**	| Code Checks				| `use static/code_checks`                  | Static analysis of the apps's source code. Aims to find usage of potentially insecure functions. Can be applied to a whole folder or, if SECONDARY_FOLDER is specified, only to the diffs computed among the 2 versions of the same codebase.  |
+**[STORAGE]**   | iCloud Content (Frida)   | `use storage/backup/icloud_content_frida`  | List files within the "Documents" directory not excluded from iCloud Backups |
 **[STORAGE]**   | Keyboard Autocomplete Caching | `use storage/caching/keyboard_autocomplete` | Dump the content of the keyboard's autocomplete databases in order to help identify if sensitive information input into the application could be cached |
 **[STORAGE]**   | Screenshot Caching        | `use storage/caching/screenshot`          | Test if a screenshot of the application's main window is cached when the application's process is moved to the background |
 **[STORAGE]**   | Application Container     | `use storage/data/container`              | Print and clone the Bundle and Data folder of the target application |
@@ -60,6 +59,7 @@ Area           	| What       		| Command                                   | Des
 **[STORAGE]**   | Plist Files               | `use storage/data/files_plist`            | List plist files contained in the app folders, alongside with their Data Protection Class. Plus, offers the chance to inspect them with _Plutil_ |
 **[STORAGE]**   | SQL Files                 | `use storage/data/files_sql`              | List SQL files contained in the app folders, alongside with their Data Protection Class. Plus, offers the chance to pull and inspect them with _SQLite3_ |
 **[STORAGE]**   | Dump Keychain             | `use storage/data/keychain_dump`          | Dump the keychain |
+**[STORAGE]**   | Dump Keychain (Frida)     | `use storage/data/keychain_dump_frida` | Retrieve all the keychain items belonging to the target application |  
 **[VARIOUS]** | Clean Storage | `use various/clean_storage` |  Clean device storage from leftovers artefacts of other tools (e.g., Frida) |
 **[VARIOUS]** | Hosts File | `use various/hosts` | Show the content of the device's /etc/hosts file, and offer the chance to edit it |
 **[VARIOUS]** | List Installed Applications | `use various/list_apps` | Provide a list of the bundle IDs of all the apps installed on the device |
