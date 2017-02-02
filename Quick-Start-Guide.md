@@ -67,7 +67,7 @@ set SETUP_DEVICE False
 set IP 192.168.0.10
 set PORT 5555
 set APP com.example.app
-use binary/metadata
+use binary/info/metadata
 ```
 
 Then, launch Needle and instruct it to load the resource file:
