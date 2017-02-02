@@ -8,19 +8,26 @@ The "`show modules`" command can be used to list all the modules currently avail
 [needle][install] > show modules
 
 Binary
-------
- binary/class_dump
- binary/compilation_checks
- binary/install
- binary/metadata
- binary/pull_ipa
- binary/shared_libraries
- binary/strings
+  ------
+    binary/info/checksums
+    binary/info/compilation_checks
+    binary/info/metadata
+    binary/info/provisioning_profile
+    binary/info/universal_links
+    binary/installation/install
+    binary/installation/pull_ipa
+    binary/reversing/class_dump
+    binary/reversing/class_dump_frida_enum-all-methods
+    binary/reversing/class_dump_frida_enum-classes
+    binary/reversing/class_dump_frida_find-class-enum-methods
+    binary/reversing/shared_libraries
+    binary/reversing/strings
 
-Comms
------
- comms/certs/delete_ca
- comms/certs/export_ca
+  Comms
+  -----
+    comms/certs/delete_ca
+    comms/certs/export_ca
+    comms/certs/import_ca
 ...
 ```
 
@@ -32,27 +39,33 @@ Otherwise, the "`search <query>`" command can be used to search available module
 
 Binary
 ------
- binary/class_dump
- binary/compilation_checks
- binary/install
- binary/metadata
- binary/pull_ipa
- binary/shared_libraries
- binary/strings
+    binary/info/checksums
+    binary/info/compilation_checks
+    binary/info/metadata
+    binary/info/provisioning_profile
+    binary/info/universal_links
+    binary/installation/install
+    binary/installation/pull_ipa
+    binary/reversing/class_dump
+    binary/reversing/class_dump_frida_enum-all-methods
+    binary/reversing/class_dump_frida_enum-classes
+    binary/reversing/class_dump_frida_find-class-enum-methods
+    binary/reversing/shared_libraries
+    binary/reversing/strings
 
 Storage
 -------
- storage/data/files_binarycookies 
+    storage/data/files_binarycookies 
 ```
 
 Once selected, the "`info`" command can be used to show details of a particular module.
 
 ```
-[needle] > use binary/strings
+[needle] > use binary/reversing/strings
 [needle][strings] > info
 
 Name: Strings
-Path: modules/binary/strings.py
+Path: modules/binary/reversing/strings.py
 Author: @LanciniMarco (@MWRLabs)
 
 Description:
