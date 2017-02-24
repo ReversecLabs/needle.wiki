@@ -60,6 +60,7 @@ Area           	| What       		| Command                                   | Des
 **[STORAGE]**   | SQL Files                 | `use storage/data/files_sql`              | List SQL files contained in the app folders, alongside with their Data Protection Class. Plus, offers the chance to pull and inspect them with _SQLite3_ |
 **[STORAGE]**   | Dump Keychain             | `use storage/data/keychain_dump`          | Dump the keychain |
 **[STORAGE]**   | Dump Keychain (Frida)     | `use storage/data/keychain_dump_frida` | Retrieve all the keychain items belonging to the target application |  
+**[VARIOUS]**   | Agent Client     | `use various/agent_client` | Send commands to the Needle Agent on the device |
 **[VARIOUS]** | Clean Storage | `use various/clean_storage` |  Clean device storage from leftovers artefacts of other tools (e.g., Frida) |
 **[VARIOUS]** | Hosts File | `use various/hosts` | Show the content of the device's /etc/hosts file, and offer the chance to edit it |
 **[VARIOUS]** | List Installed Applications | `use various/list_apps` | Provide a list of the bundle IDs of all the apps installed on the device |
