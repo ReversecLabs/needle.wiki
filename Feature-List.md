@@ -47,6 +47,7 @@ Area           	| What       		| Command                                   | Des
 **[HOOKING]**   | Frida trace               | `use hooking/frida/frida_trace`           | Trace the specified functions using frida-trace |
 **[HOOKING]**   | Anti Hooking Check   | `use hooking/frida/script_anti-hooking-check` | Display an Alert in the target application. Can be used as simple proof that there are no anti-hooking checks in place |
 **[HOOKING]**   | Dump UI             | `use hooking/frida/script_dump-ui`    | Print the view hierarchy |
+**[HOOKING]**   | Frida Jailbreak Detection Bypass | `use hooking/frida/script_jailbreak-detection-bypass.py` | Hooks native function calls to hide common jailbreak packages and binaries. Also hooks ObjC jailbreak detection classes |
 **[HOOKING]** | List Tweaks       | `use hooking/theos/list_tweaks`   | List all the Tweaks installed using Needle |
 **[HOOKING]** | Theos Tweak       | `use hooking/theos/theos_tweak`   | Automate management of THEOS Tweaks |
 **[STATIC]**	| Code Checks				| `use static/code_checks`                  | Static analysis of the apps's source code. Aims to find usage of potentially insecure functions. Can be applied to a whole folder or, if SECONDARY_FOLDER is specified, only to the diffs computed among the 2 versions of the same codebase.  |
