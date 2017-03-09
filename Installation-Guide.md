@@ -16,8 +16,10 @@ The only prerequisite is a Jailbroken device, with the following packages instal
 * Add the following repository to the Cydia Sources: http://mobiletools.mwrinfosecurity.com/cydia/ 
 * Search for `NeedleAgent` and install the package
 
-![](https://raw.githubusercontent.com/mwrlabs/needle/master/.github/install_agent_1.jpg) 
+![](https://raw.githubusercontent.com/mwrlabs/needle/master/.github/install_agent_1.jpg)
+ 
 ![](https://raw.githubusercontent.com/mwrlabs/needle/master/.github/install_agent_2.jpg) 
+
 ![](https://raw.githubusercontent.com/mwrlabs/needle/master/.github/install_agent_3.jpg)
 
 
