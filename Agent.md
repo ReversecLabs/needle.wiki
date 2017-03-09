@@ -19,8 +19,55 @@ The response from the agent varies depending on the command that is run but ther
 
 When a client connects to the agent, a socket object is created to handle the connection and to deal with sending and receiving messages. All messages received are sent to the command handler: this is where parsing of opcodes and arguments happens, as well as delegation to the helper classes to get the response messages.
 
+The list of Opcodes currently supported by the agent is shown in the following image:
+
+![](https://raw.githubusercontent.com/mwrlabs/needle/master/.github/api_agent.png)
 
 
+# Extension guide
+The agent is mainly written in Objective-C but some functionality is implemented in C. 
+The UI is made using iOS storyboards.
+
+#### Creating a new opcode
+
+Adding in a new opcode can be as simple as creating a new class. These are the requirements for a new opcode method:
+
+1. _The name of the class should match the convention_: `OpcodeNAME`, where must `NAME` must be the name of the opcode in all caps (e.g., `OpcodeSTOP.m`). Needle agent will convert any opcodes that are input into all caps so it is more forgiving over user input and this makes opcode methods stand out from other methods.
+2. _The method takes exactly one argument of type `NSArray*.`_: This will contain the arguments and options for the opcode.
+3. _The method must return an `NSString*`_: This message will be formatted and sent back to the client.
+
+NeedleAgent receives input as a string and will split it on each set of whitespace characters into an array of strings. It then uses the first string as the opcode and the subsequent strings are sent as arguments to the method.
+
+#### Example
+In this example we will write a method that can perform a calculation on two numbers.
+
+Create a new Objective-C file called `OpcodeCALC.m`, which extends `OpcodeProtocol.h` and implements the `+(NSString *)run:(NSArray *)args` method:
+
+``` objective-c
+//
+//  OpcodeOS_VERSION.m
+//  needleAgent
+//
+#import "OpcodeProtocol.h"
+
+@interface OpcodeOS_VERSION : NSObject <OPCODE>
+@end
+
+
+@implementation OpcodeOS_VERSION
+
++(NSString *)run:(NSArray *)args
+{
+    NSLog(@"Performing a calculation");
+    float num1 = [arguments[0] floatValue];
+    float num2 = [arguments[1] floatValue];
+    float res = num1 + num2;
+
+    NSString * responseString = [NSString stringWithFormat:@"%@: %f", COMMAND_RETURN, res];
+    return responseString;
+}
+@end
+```
 
 
 
