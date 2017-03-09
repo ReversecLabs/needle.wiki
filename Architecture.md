@@ -39,6 +39,9 @@ The framework core exposes APIs to interact with the local and remote OS. These 
 A high-level view of the design is shown in the following image:
 
 ![](https://raw.githubusercontent.com/mwrlabs/needle/master/.github/api_design.png)
+
+The list of Opcodes currently supported by the agent is shown in the following image:
+
 ![](https://raw.githubusercontent.com/mwrlabs/needle/master/.github/api_agent.png)
 
 ### Module Templates
