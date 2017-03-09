@@ -1,7 +1,7 @@
 # **1. Device Setup**
 
 
-#### Prerequisite
+#### Prerequisites
 
 The only prerequisite is a Jailbroken device, with the following packages installed:
 
