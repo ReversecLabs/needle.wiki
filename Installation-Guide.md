@@ -2,11 +2,23 @@
 
 ## **1. Device Setup**
 
+
+#### Prerequisite
+
 The only prerequisite is a Jailbroken device, with the following packages installed:
 
 * `Cydia`
 * `OpenSSH`
 * `Apt 0.7 Strict`
+
+#### Install the Needle Agent
+
+* Add the following repository to the Cydia Sources: http://mobiletools.mwrinfosecurity.com/cydia/ 
+* Search for `NeedleAgent` and install the package
+
+![](https://raw.githubusercontent.com/mwrlabs/needle/master/.github/install_agent_1.jpg) 
+![](https://raw.githubusercontent.com/mwrlabs/needle/master/.github/install_agent_2.jpg) 
+![](https://raw.githubusercontent.com/mwrlabs/needle/master/.github/install_agent_3.jpg)
 
 
 
@@ -55,8 +67,3 @@ wget https://github.com/mitmproxy/mitmproxy/releases/download/v0.17.1/mitmproxy-
 tar -xvzf mitmproxy-0.17.1-osx.tar.gz
 sudo cp mitmproxy-0.17.1-osx/mitm* /usr/local/bin/
 ```
-
-
-# Using Docker
-
-Coming soon...
