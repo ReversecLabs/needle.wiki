@@ -14,7 +14,7 @@ The only prerequisite is a Jailbroken device, with the following packages instal
 * Search for `NeedleAgent` and install the package
 
 
-![](https://raw.githubusercontent.com/mwrlabs/needle/master/.github/install_agent_1.jpg)  ![](https://raw.githubusercontent.com/mwrlabs/needle/master/.github/install_agent_2.jpg)  ![]
+![](https://raw.githubusercontent.com/mwrlabs/needle/master/.github/install_agent_1.jpg)  ![](https://raw.githubusercontent.com/mwrlabs/needle/master/.github/install_agent_2.jpg)
 
 * If the setup process is successful, you'll find the `NeedleAgent` app on the home screen
 
