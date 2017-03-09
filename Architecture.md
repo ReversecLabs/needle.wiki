@@ -11,7 +11,8 @@ To get a sense for the components that compose Needle, here's a list that explai
 ```
 needle
 |-- core                                    
-|   |-- device                              
+|   |-- device          
+|   |   |-- agent.py                        [manage connection with the agent and command execution]                    
 |   |   |-- app.py                          [wrapper for managing installed apps]
 |   |   |-- device.py                       [manage connection with the device & basic commands]
 |   |   |-- installer.py                    [install all the tools/dependencies needed on the device]
