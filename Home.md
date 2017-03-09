@@ -18,5 +18,6 @@ Created by **MWR InfoSecurity** ([@MWRLabs](https://www.twitter.com/@MWRLabs))
 ## Developers
 
 1. [Architecture](https://github.com/mwrlabs/needle/wiki/Architecture)
-2. [How to Contribute](https://github.com/mwrlabs/needle/wiki/How-To-Contribute)
-3. [Contribution Guide](https://github.com/mwrlabs/needle/blob/master/.github/CONTRIBUTING.md)
+2. [Architecture](https://github.com/mwrlabs/needle/wiki/Agent)
+3. [How to Contribute](https://github.com/mwrlabs/needle/wiki/How-To-Contribute)
+4. [Contribution Guide](https://github.com/mwrlabs/needle/blob/master/.github/CONTRIBUTING.md)
