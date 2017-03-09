@@ -1,7 +1,7 @@
 # Start NeedleAgent
 
 * Open the `NeedleAgent` app on your device.
-* Then, tap on `Listen` in the top left corner and it will start listening on port 4444 by default. This can be changed using the field in the top right.
+* Then, tap on `Listen` in the top left corner and it will start listening on port `4444` by default. This can be changed using the field in the top right.
 
 ![](https://raw.githubusercontent.com/mwrlabs/needle/master/.github/install_agent_4.jpg)
 
