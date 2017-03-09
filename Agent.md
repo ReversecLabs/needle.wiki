@@ -31,8 +31,9 @@ The UI is made using iOS storyboards.
 Adding in a new opcode can be as simple as creating a new class. These are the requirements for a new opcode method:
 
 1. _The name of the class should match the convention_: `OpcodeNAME`, where `NAME` must be the name of the opcode in all caps (e.g., `OpcodeSTOP.m`). Needle agent will convert any opcodes that are input into all caps so it is more forgiving over user input and this makes opcode methods stand out from other methods.
-2. _The method takes exactly one argument of type `NSArray*.`_: This will contain the arguments and options for the opcode.
-3. _The method must return an `NSString*`_: This message will be formatted and sent back to the client.
+2. _The class must implement the `run` method_
+   - which takes exactly one argument of type `NSArray*.`_: this will contain the arguments and options for the opcode
+   - and which must return an `NSString*`_: this message will be formatted and sent back to the client.
 
 NeedleAgent receives input as a string and will split it on each set of whitespace characters into an array of strings. It then uses the first string as the opcode and the subsequent strings are sent as arguments to the method.
 
@@ -71,7 +72,7 @@ Create a new Objective-C file called `OpcodeCALC.m`, which extends `OpcodeProtoc
 
 # Building from source
 
-Xcode and an apple developer account (the free one) are required to build the agent. [cocoa pods](https://cocoapods.org) are also needed to install the project dependencies.
+Xcode and an Apple developer account are required to build the agent. [cocoa pods](https://cocoapods.org) are also needed to install the project dependencies.
 
 
 #### Get a copy of the Agent
