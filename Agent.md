@@ -4,6 +4,7 @@ NeedleAgent is an open source iOS app complementary to [needle](https://github.c
 
 The agent has certain messages (opcodes) that it will respond to, and, like needle, it is designed to be easily extensible: adding an opcode to the agent only requires one method to be written.
 
+The code of the Agent is hosted on Github: https://github.com/mwrlabs/needle-agent
 
 # Architecture
 
