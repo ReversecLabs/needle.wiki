@@ -30,7 +30,7 @@ The UI is made using iOS storyboards.
 
 Adding in a new opcode can be as simple as creating a new class. These are the requirements for a new opcode method:
 
-1. _The name of the class should match the convention_: `OpcodeNAME`, where must `NAME` must be the name of the opcode in all caps (e.g., `OpcodeSTOP.m`). Needle agent will convert any opcodes that are input into all caps so it is more forgiving over user input and this makes opcode methods stand out from other methods.
+1. _The name of the class should match the convention_: `OpcodeNAME`, where `NAME` must be the name of the opcode in all caps (e.g., `OpcodeSTOP.m`). Needle agent will convert any opcodes that are input into all caps so it is more forgiving over user input and this makes opcode methods stand out from other methods.
 2. _The method takes exactly one argument of type `NSArray*.`_: This will contain the arguments and options for the opcode.
 3. _The method must return an `NSString*`_: This message will be formatted and sent back to the client.
 
