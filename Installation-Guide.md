@@ -1,14 +1,14 @@
 # **1. Device Setup**
 
 
-#### Prerequisites
+### Prerequisites
 
 The only prerequisite is a Jailbroken device, with the following packages installed:
 
 * `Cydia`
 * `Apt 0.7 Strict`
 
-#### Install the Needle Agent
+### Install the Needle Agent
 
 * Add the following repository to the Cydia Sources: http://mobiletools.mwrinfosecurity.com/cydia/  
 * Search for `NeedleAgent` and install the package
