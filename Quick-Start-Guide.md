@@ -29,7 +29,7 @@ exec_command help jobs load push resource set shell_local unset
 [needle] > show options
 Name          Current Value   		Required   Description
 ------------  -------------   		--------   -----------
-AGENT_PORT    4444                      yes       Port on which the Needle Agent is listening
+AGENT_PORT    4444                  yes       Port on which the Needle Agent is listening
 APP                            		no        Bundle ID of the target application (e.g., com.example.app). Leave empty to launch wizard
 DEBUG         False            		yes       Enable debugging output
 IP            127.0.0.1        		yes       IP address of the testing device (set to localhost to use USB)
