@@ -63,7 +63,7 @@ Create a new Objective-C file called `OpcodeCALC.m`, which extends `OpcodeProtoc
     float num2 = [arguments[1] floatValue];
     float res = num1 + num2;
 
-    NSString * responseString =  [NSString stringWithFormat:@"%@%f%@", COMMAND_OUTPUT_START, res, COMMAND_OUTPUT_END];
+    NSString * responseString =  [NSString stringWithFormat:@"%f%@", res, COMMAND_OUTPUT_END];
     return responseString;
 }
 @end
