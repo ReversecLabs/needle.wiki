@@ -57,7 +57,8 @@ The tool has some global options (listed with the "`show options`" command, and 
 * **SAVE_HISTORY**: if set to True, the command history will be persisted across sessions
 * **VERBOSE, DEBUG**: if set to True, they will enable verbose and debug logging, respectively
 
-###### N.B. installation of dependencies has now been moved to its own module ('use device/dependency_installer`)
+###### Device Dependencies
+Note that installation of dependencies has now been moved to its own module (`use device/dependency_installer`)
 
 #### Automated, using a resource file
 
