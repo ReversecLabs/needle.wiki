@@ -70,10 +70,6 @@ $ cat config.txt
 set DEBUG False
 set VERBOSE False
 
-# If SETUP_DEVICE is set to True, 
-# Needle will automatically install all the required tools on the device
-set SETUP_DEVICE False
-
 set IP 192.168.0.10
 set PORT 5555
 set APP com.example.app
