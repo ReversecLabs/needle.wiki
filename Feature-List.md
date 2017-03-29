@@ -56,6 +56,7 @@ Area           	| What       		| Command                                   | Des
 **[HOOKING]**  | Frida Touch Id Bypass | `use hooking/frida/script_touch-id-bypass` | Bypasses Touch Id authentication using frida instead. Can be used on devices that do not support cycript |
 **[HOOKING]** | List Tweaks       | `use hooking/theos/list_tweaks`   | List all the Tweaks installed using Needle |
 **[HOOKING]** | Theos Tweak       | `use hooking/theos/theos_tweak`   | Automate management of THEOS Tweaks |
+**[MDM]**     | MDM Effective User Settings | `use mdm/effective_user_settings` | Extract and compare the configuration of the device against a supplied configuration file, and present a summary of any conflicts found between the two configurations along with recommended changes |
 **[STATIC]**	| Code Checks				| `use static/code_checks`                  | Static analysis of the apps's source code. Aims to find usage of potentially insecure functions. Can be applied to a whole folder or, if SECONDARY_FOLDER is specified, only to the diffs computed among the 2 versions of the same codebase.  |
 **[STORAGE]**   | iCloud Content (Frida)   | `use storage/backup/icloud_content_frida`  | List files within the "Documents" directory not excluded from iCloud Backups |
 **[STORAGE]**   | Keyboard Autocomplete Caching | `use storage/caching/keyboard_autocomplete` | Dump the content of the keyboard's autocomplete databases in order to help identify if sensitive information input into the application could be cached |
