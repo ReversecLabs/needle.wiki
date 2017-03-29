@@ -58,7 +58,7 @@ The tool has some global options (listed with the "`show options`" command, and 
 * **VERBOSE, DEBUG**: if set to True, they will enable verbose and debug logging, respectively
 
 ###### Device Dependencies
-Note that installation of dependencies has now been moved to its own module (`use device/dependency_installer`)
+Note that installation of dependencies has now been moved to its own module (`use device/dependency_installer`).
 
 #### Automated, using a resource file
 
