@@ -27,19 +27,21 @@ back exit info kill pull reload search shell show use
 exec_command help jobs load push resource set shell_local unset
 
 [needle] > show options
-Name          Current Value   		Required   Description
-------------  -------------   		--------   -----------
-AGENT_PORT    4444                  yes       Port on which the Needle Agent is listening
-APP                            		no        Bundle ID of the target application (e.g., com.example.app). Leave empty to launch wizard
-DEBUG         False            		yes       Enable debugging output
-IP            127.0.0.1        		yes       IP address of the testing device (set to localhost to use USB)
-OUTPUT_FOLDER /root/.needle/output  yes       Full path of the output folder, where to store the output of the modules
-PASSWORD      ******           		yes       SSH Password of the testing device
-PORT          2222             		yes       Port of the SSH agent on the testing device (needs to be != 22 to use USB)
-PUB_KEY_AUTH  True                  yes       Use public key auth to authenticate to the device. Key must be present in the ssh-agent if a 
-SAVE_HISTORY  True                  yes       Persists command history across sessions
-USERNAME      root             		yes       SSH Username of the testing device
-VERBOSE       True             		yes       Enable verbose output
+
+  Name                      Current Value                Required  Description
+  ------------------------  -------------                --------  -----------
+  AGENT_PORT                4444                         yes       Port on which the Needle Agent is listening
+  APP                                                    no        Bundle ID of the target application (e.g., com.example.app). Leave empty to launch wizard
+  DEBUG                     False                        yes       Enable debugging output
+  IP                        127.0.0.1                    yes       IP address of the testing device (set to localhost to use USB)
+  OUTPUT_FOLDER             /root/.needle/output         yes       Full path of the output folder, where to store the output of the modules
+  PASSWORD                  ********                     yes       SSH Password of the testing device
+  PORT                      2222                         yes       Port of the SSH agent on the testing device (needs to be != 22 to use USB)
+  PUB_KEY_AUTH              True                         yes       Use public key auth to authenticate to the device. Key must be present in the ssh-agent if a passphrase is used
+  SAVE_HISTORY              True                         yes       Persists command history across sessions
+  SKIP_OUTPUT_FOLDER_CHECK  False                        no        Skip the check that ensures the output folder does not already contain other files. It will automatically overwrite any file
+  USERNAME                  root                         yes       SSH Username of the testing device
+  VERBOSE                   True                         yes       Enable verbose output
 
 [needle] >
 ```
@@ -56,6 +58,12 @@ The tool has some global options (listed with the "`show options`" command, and 
 * **OUTPUT_FOLDER**: this is the full path of the output folder, where Needle will store the output of the modules
 * **SAVE_HISTORY**: if set to True, the command history will be persisted across sessions
 * **VERBOSE, DEBUG**: if set to True, they will enable verbose and debug logging, respectively
+
+
+Skip the check that ensures the output folder does not already contain other files. '
+                                                                                                           'It will automatically overwrite any file
+
+
 
 ###### Device Dependencies
 Note that installation of dependencies has now been moved to its own module (`use device/dependency_installer`).
