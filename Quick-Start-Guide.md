@@ -56,13 +56,9 @@ The tool has some global options (listed with the "`show options`" command, and 
 * **AGENT_PORT**: Port on which the NeedleAgent installed on the device is listening to
 * **APP**: this is the bundle identifier of the app to analyse (e.g., "com.example.app"). If it is not known beforehand, this field can be left empty. In this case, Needle will launch a wizard which prompts the user to select an app among those already installed on the device
 * **OUTPUT_FOLDER**: this is the full path of the output folder, where Needle will store the output of the modules
+* **SKIP_OUTPUT_FOLDER_CHECK**: if set to True, it will skip the check that ensures the output folder does not already contain other files
 * **SAVE_HISTORY**: if set to True, the command history will be persisted across sessions
 * **VERBOSE, DEBUG**: if set to True, they will enable verbose and debug logging, respectively
-
-
-Skip the check that ensures the output folder does not already contain other files. '
-                                                                                                           'It will automatically overwrite any file
-
 
 
 ###### Device Dependencies
