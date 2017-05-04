@@ -1,4 +1,4 @@
-Area           	| What       		| Command                                   | Description    | Auto-Issue Detection
+Area           	| What       		| Command                                   | Description    | Issues Auto-Detection
 ------------- 	| -------------		| -------------                             | -------------  | -------------
 **[CORE]**	| CLI interface		| `python needle.py`                        |                |
 **[CORE]**      | Use resource file           | `python -r <path to file>`                | Executes commands from a resource file |
