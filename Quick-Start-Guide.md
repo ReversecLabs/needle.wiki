@@ -95,7 +95,7 @@ Every issue will hold the following attributes:
 * `app`: the app in which the issue has been identified
 * `module`: the module who identified the issue
 * `content`: the actual issue
-* `confidence level: one among ‘HIGH’, ‘MEDIUM’, ‘INVESTIGATE’, or ‘INFORMATIONAL’
+* `confidence level`: one among ‘HIGH’, ‘MEDIUM’, ‘INVESTIGATE’, or ‘INFORMATIONAL’
 * `outfile`: for verbose output, path of the file containing the full issue
 
 
