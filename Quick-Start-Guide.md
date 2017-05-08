@@ -143,7 +143,7 @@ In case you'll want to manually add an issue to the collection, you can invoke t
 [needle] > issues
 [+] The following issues have been identified:
 [!] ISSUE #0
-[!] 	                 App: uk.co.bbc.newsuk
+[!] 	                 App: com.ios.example
 [!] 	              Module: modules/binary/info/metadata.py
 [!] 	                Name: ATS Disabled
 [!] 	             Content: NSAllowsArbitraryLoads: True
@@ -152,16 +152,16 @@ In case you'll want to manually add an issue to the collection, you can invoke t
 
 
 [!] ISSUE #1
-[!] 	                 App: uk.co.bbc.newsuk
+[!] 	                 App: com.ios.example
 [!] 	              Module: modules/storage/data/keychain_dump_frida.py
 [!] 	                Name: Keychain items detected (1)
 [!] 	             Content: See the content of the linked file
 [!] 	          Confidence: INVESTIGATE
-[!] 	             Outfile: /Users/marco/.needle/output/frida_script_dump_keychain.txt
+[!] 	             Outfile: /root/.needle/output/frida_script_dump_keychain.txt
 
 
 [!] ISSUE #2
-[!] 	                 App: uk.co.bbc.newsuk
+[!] 	                 App: com.ios.example
 [!] 	              Module: manual
 [!] 	                Name: A new issue!
 [!] 	             Content: This issue has been added manually
