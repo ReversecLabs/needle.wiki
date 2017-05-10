@@ -85,3 +85,7 @@ Then, launch Needle and instruct it to load the resource file:
 ```
 python needle.py -r config.txt
 ```
+
+#### Non-interactive mode (CLI)
+
+Please refer to the relevant [page](https://github.com/mwrlabs/needle/wiki/Non-interactive-Mode)
