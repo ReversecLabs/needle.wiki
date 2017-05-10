@@ -88,4 +88,4 @@ python needle.py -r config.txt
 
 #### Non-interactive mode (CLI)
 
-Please refer to the relevant [page](https://github.com/mwrlabs/needle/wiki/Non-interactive-Mode)
+Please refer to the relevant [page](https://github.com/mwrlabs/needle/wiki/Non-interactive-Mode).
