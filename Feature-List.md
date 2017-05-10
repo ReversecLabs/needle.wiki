@@ -1,12 +1,14 @@
 Area           	| What       		| Command                                   | Description    | Issues Auto-Detection
 ------------- 	| -------------		| -------------                             | -------------  | -------------
-**[CORE]**	| CLI interface		| `python needle.py`                        |                |
-**[CORE]**      | Use resource file           | `python -r <path to file>`                | Executes commands from a resource file |
+**[CORE]**	| Console interface		| `python needle.py`                        |                |
+**[CORE]**      | Use resource file           | `python needle.py -r <path to file>`                | Executes commands from a resource file |
+**[CORE]**	| Non-interactive mode		| `python needle-cli.py`                        |                |
 **[CORE]**	| Session manager 	|                                           | SSH, USB over SSH |
-**[CORE]**      | Device auto-configuration |  `set SETUP_DEVICE True`      | On launch, Needle checks if all the tools needed are already on the device, otherwise it will install them |
 **[CORE]**	| Modular approach 	| `show modules`, `use <module_name>`, `show [options\source\info\globals]` | Show details of a particular module, once selected |
 **[CORE]**      | Background jobs       | `jobs`, `kill <num>`              | List running jobs and kill them |
 **[CORE]**	| Search         	| `search <query>`                          | Search available modules |
+**[CORE]**      | List issues           | `issues`                          | Show identified issues |
+**[CORE]**      | Add issue           | `add_issue`                          | Manually add an issue to the collection |
 **[CORE]**      | Local command         | `<cmd>`                           | Execute a command on the local workstation |
 **[CORE]**	| Drop shell		| `shell`                         	        | Drop a shell on the remote device |
 **[CORE]**	| Do command		| `exec_command <cmd>`                      | Execute a single command on the remote device |
