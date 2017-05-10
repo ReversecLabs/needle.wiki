@@ -1,5 +1,3 @@
-# Manage Issues
-
 Needle now provides **automatic issue detection**: modules will automatically detect and keep track of issues in the target app. Just use the various modules implemented in needle and they will automatically populate the list of issues. For a full list of modules supporting this feature, please refer to the [module list](https://github.com/mwrlabs/needle/wiki/Feature-List).
 
 Every issue will hold the following attributes: 
