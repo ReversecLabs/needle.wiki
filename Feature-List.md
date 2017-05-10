@@ -2,7 +2,7 @@ Area           	| What       		| Command                                   | Des
 ------------- 	| -------------		| -------------                             | -------------  | -------------
 **[CORE]**	| Console interface		| `python needle.py`                        |                |
 **[CORE]**      | Use resource file           | `python needle.py -r <path to file>`                | Executes commands from a resource file |
-**[CORE]**	| Non-interactive mode		| `python needle-cli.py`                        | [see doc](https://github.com/mwrlabs/needle/wiki/Non-interactive-Mode)               |
+**[CORE]**	| Non-interactive mode		| `python needle-cli.py`                        | [See relevant page](https://github.com/mwrlabs/needle/wiki/Non-interactive-Mode)               |
 **[CORE]**	| Session manager 	|                                           | SSH, USB over SSH |
 **[CORE]**	| Modular approach 	| `show modules`, `use <module_name>`, `show [options\source\info\globals]` | Show details of a particular module, once selected |
 **[CORE]**      | Background jobs       | `jobs`, `kill <num>`              | List running jobs and kill them |
