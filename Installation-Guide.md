@@ -1,4 +1,4 @@
-# **1. Device Setup**
+# **Device Setup**
 
 
 ### Prerequisites
@@ -21,7 +21,7 @@ The only prerequisite is a Jailbroken device, with the following packages instal
 ![](https://raw.githubusercontent.com/mwrlabs/needle/master/.github/install_agent_3.jpg)
 
 
-# **2. Workstation Setup**
+# **Workstation Setup**
 
 ### Get a copy of Needle
 
