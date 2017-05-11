@@ -21,7 +21,7 @@ Type `issues` to have a list of all the issues identified printed to screen.
 [needle] > issues
 [+] The following issues have been identified:
 [!] ISSUE #0
-[!] 	                 App: uk.co.bbc.newsuk
+[!] 	                 App: mwr.ios.dvia
 [!] 	              Module: modules/binary/info/metadata.py
 [!] 	                Name: ATS Disabled
 [!] 	             Content: NSAllowsArbitraryLoads: True
@@ -30,7 +30,7 @@ Type `issues` to have a list of all the issues identified printed to screen.
 
 
 [!] ISSUE #1
-[!] 	                 App: uk.co.bbc.newsuk
+[!] 	                 App: mwr.ios.dvia
 [!] 	              Module: modules/storage/data/keychain_dump_frida.py
 [!] 	                Name: Keychain items detected (1)
 [!] 	             Content: See the content of the linked file
@@ -44,7 +44,7 @@ In case you'll want to manually add an issue to the collection, you can invoke t
 
 ```
 [needle] > add_issue
-[>][QUESTION] Please insert app: uk.co.bbc.newsuk
+[>][QUESTION] Please insert app: mwr.ios.dvia
 [>][QUESTION] Please insert module: manual
 [>][QUESTION] Please insert name: A new issue!
 [>][QUESTION] Please insert content: This issue has been added manually
@@ -53,7 +53,7 @@ In case you'll want to manually add an issue to the collection, you can invoke t
 [needle] > issues
 [+] The following issues have been identified:
 [!] ISSUE #0
-[!] 	                 App: com.ios.example
+[!] 	                 App: mwr.ios.dvia
 [!] 	              Module: modules/binary/info/metadata.py
 [!] 	                Name: ATS Disabled
 [!] 	             Content: NSAllowsArbitraryLoads: True
@@ -62,7 +62,7 @@ In case you'll want to manually add an issue to the collection, you can invoke t
 
 
 [!] ISSUE #1
-[!] 	                 App: com.ios.example
+[!] 	                 App: mwr.ios.dvia
 [!] 	              Module: modules/storage/data/keychain_dump_frida.py
 [!] 	                Name: Keychain items detected (1)
 [!] 	             Content: See the content of the linked file
@@ -71,7 +71,7 @@ In case you'll want to manually add an issue to the collection, you can invoke t
 
 
 [!] ISSUE #2
-[!] 	                 App: com.ios.example
+[!] 	                 App: mwr.ios.dvia
 [!] 	              Module: manual
 [!] 	                Name: A new issue!
 [!] 	             Content: This issue has been added manually
