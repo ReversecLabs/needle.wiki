@@ -56,6 +56,7 @@ Area           	| What       		| Command                                   | Des
 **[HOOKING]**   | Anti Hooking Check   | `use hooking/frida/script_anti-hooking-check` | Display an Alert in the target application. Can be used as simple proof that there are no anti-hooking checks in place |
 **[HOOKING]**   | Dump UI             | `use hooking/frida/script_dump-ui`    | Print the view hierarchy |
 **[HOOKING]**   | Hook all Methods    | `use hooking/frida/script_hook-all-methods-of-class` | Hook all the methods of the specified class | 
+**[HOOKING]**   | Hook Specific Method    | `use hooking/frida/script_hook-method-of-class` | Hook a particular method of a specific class | 
 **[HOOKING]**  | Frida Touch Id Bypass | `use hooking/frida/script_touch-id-bypass` | Bypasses Touch Id authentication using frida instead. Can be used on devices that do not support cycript |
 **[HOOKING]** | List Tweaks       | `use hooking/theos/list_tweaks`   | List all the Tweaks installed using Needle |
 **[HOOKING]** | Theos Tweak       | `use hooking/theos/theos_tweak`   | Automate management of THEOS Tweaks |
