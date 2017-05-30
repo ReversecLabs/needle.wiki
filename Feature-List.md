@@ -15,7 +15,7 @@ Area           	| What       		| Command                                   | Des
 **[CORE]**	| Push/pull		| `<push\pull> <src> <dst>`                     | Push/pull files on the device |
 **[BINARY]**    | Checksums             | `use binary/info/checksums`       | Compute different checksums of the application binary: MD5, SHA1, SHA224, SHA256, SHA384, SHA512
 **[BINARY]**	| Compilation Checks	| `use binary/info/compilation_checks`           | Check for protections (PIE, ARC, stack canaries, binary encryption) | :white_check_mark:
-**[BINARY]**	| App Metadata 				| `use binary/info/metadata`                 | Display the app's metadata (UUID, app name/version, bundle name/id, bundle/data/binary directory, binary path/name, entitlements, url handlers, architectures, platform/sdk/os version), ATS settings, app extensions | :white_check_mark:
+**[BINARY]**	| App Metadata 				| `use binary/info/metadata`                 | Display the app's metadata (UUID, app name/version, bundle name/id, bundle/data/binary directory, binary path/name, signer identity, entitlements, url handlers, architectures, platform/sdk/os version), ATS settings, app extensions | :white_check_mark:
 **[BINARY]**    | Provisioning Profile | `use binary/info/provisioning_profile`         | Inspect the provisioning profile of the application |
 **[BINARY]**    | Universal Links	   | `use binary/info/universal_links` 	| Display an applications universal links. Can also determine if apple-app-site-association is signed or not |
 **[BINARY]**    | Install IPA          | `use binary/installation/install`     | Automatically upload and install an IPA on the device |
