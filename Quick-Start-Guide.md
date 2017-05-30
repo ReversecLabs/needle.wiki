@@ -33,6 +33,7 @@ exec_command help jobs load push resource set shell_local unset
   AGENT_PORT                4444                         yes       Port on which the Needle Agent is listening
   APP                                                    no        Bundle ID of the target application (e.g., com.example.app). Leave empty to launch wizard
   DEBUG                     False                        yes       Enable debugging output
+  HIDE_SYSTEM_APPS          False                        yes       If set to True, only 3rd party apps will be shown
   IP                        127.0.0.1                    yes       IP address of the testing device (set to localhost to use USB)
   OUTPUT_FOLDER             /root/.needle/output         yes       Full path of the output folder, where to store the output of the modules
   PASSWORD                  ********                     yes       SSH Password of the testing device
@@ -57,6 +58,7 @@ The tool has some global options (listed with the "`show options`" command, and 
 * **APP**: this is the bundle identifier of the app to analyse (e.g., "com.example.app"). If it is not known beforehand, this field can be left empty. In this case, Needle will launch a wizard which prompts the user to select an app among those already installed on the device
 * **OUTPUT_FOLDER**: this is the full path of the output folder, where Needle will store the output of the modules
 * **SKIP_OUTPUT_FOLDER_CHECK**: if set to True, it will skip the check that ensures the output folder does not already contain other files
+* **HIDE_SYSTEM_APPS**: if set to True, only 3rd party apps will be shown
 * **SAVE_HISTORY**: if set to True, the command history will be persisted across sessions
 * **VERBOSE, DEBUG**: if set to True, they will enable verbose and debug logging, respectively
 
