@@ -53,7 +53,7 @@ Area           	| What       		| Command                                   | Des
 **[HOOKING]**   | Frida launcher               | `use hooking/frida/frida_launcher`           | Run Frida scripts (JS payloads) |
 **[HOOKING]**   | Frida shell               | `use hooking/frida/frida_shell`           | Spawn a Frida shell attached to the target app |
 **[HOOKING]**   | Frida trace               | `use hooking/frida/frida_trace`           | Trace the specified functions using frida-trace |
-**[HOOKING]**   | Anti Hooking Check   | `use hooking/frida/script_anti-hooking-check` | Display an Alert in the target application. Can be used as simple proof that there are no anti-hooking checks in place |
+**[HOOKING]**   | Anti Hooking Check   | `use hooking/frida/script_anti-hooking-check` | Display an Alert in the target application. Can be used as simple proof that there are no anti-hooking checks in place | :white_check_mark:
 **[HOOKING]**   | Dump UI             | `use hooking/frida/script_dump-ui`    | Print the view hierarchy |
 **[HOOKING]**   | Hook all Methods    | `use hooking/frida/script_hook-all-methods-of-class` | Hook all the methods of the specified class | 
 **[HOOKING]**   | Hook Specific Method    | `use hooking/frida/script_hook-method-of-class` | Hook a particular method of a specific class | 
