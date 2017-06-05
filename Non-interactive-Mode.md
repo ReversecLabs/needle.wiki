@@ -25,3 +25,12 @@ The command above will, in order:
 * run some modules (`binary/info/metadata`, and `device/agent_client` with the `COMMAND=OS_VERSION` option)
 
 As always, you will find all the collected artifacts (and issues) in the folder specified by the global `OUTPUT_FOLDER`.
+
+
+## CI Integration
+
+Non-interactive mode (together with the automatic issue detection feature) enabled needle to be integrated in a CI pipeline.
+
+For an example on how to integrate needle with Jenkins, please see the related blog post:
+
+* [Needle meets Jenkins: how to include Needle in your CI pipeline](http://mobiletools.mwrinfosecurity.com/Needle-Meets-Jenkins/)
