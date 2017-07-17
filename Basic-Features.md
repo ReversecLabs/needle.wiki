@@ -8,7 +8,7 @@ Needle's CLI is basically a shell itself, so it is possible to run commands on t
 ```
 [needle] > cat /etc/hostname
 [*] Executing Local Command: cat /etc/hostname
-launchpad
+kali
 
 [needle] > ifconfig lo
 [*] Executing Local Command: ifconfig lo
