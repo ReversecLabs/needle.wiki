@@ -8,6 +8,8 @@ The only prerequisite is a Jailbroken device, with the following packages instal
 * `Cydia`
 * `Apt 0.7 Strict`
 
+(For non-essential prerequisites, please refer to [Device Dependencies](https://github.com/mwrlabs/needle/wiki/Quick-Start-Guide#device-dependencies).
+
 ### Install the Needle Agent
 
 * Add the following repository to the Cydia Sources: http://mobiletools.mwrinfosecurity.com/cydia/  
