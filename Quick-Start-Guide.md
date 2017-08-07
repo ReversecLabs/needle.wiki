@@ -64,7 +64,7 @@ The tool has some global options (listed with the "`show options`" command, and 
 
 
 ###### Device Dependencies
-Note that installation of dependencies on the device has now been moved to its own module (`use device/dependency_installer`).
+Needle relies on some dependencies that needs to be installed on the device prior to its use: the `device/dependency_installer` module can be used to  automatically configure the testing device.
 
 #### Automated, using a resource file
 
